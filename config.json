@@ -1,0 +1,8 @@
+{
+  "source_dir": "source",
+  "backup_dir": "backups",
+  "restore_dir": "test_restore",
+  "interval_minutes": 60,
+  "keep_last": 5,
+  "journal_path": "journal.json"
+}
